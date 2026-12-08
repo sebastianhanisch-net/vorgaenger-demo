@@ -1,0 +1,1078 @@
+{
+ "meta": {
+  "zeitgrenze": 30.0,
+  "zufalls_seed_bloecke": {
+   "pgrid": 21000000,
+   "p01": 22000000,
+   "aufwand": 23000000,
+   "kodierung": 26000000,
+   "planted_x0": 24000000,
+   "planted_zufall": 25000000,
+   "gross": 27000000
+  },
+  "loeser_zufalls_seed": 0,
+  "faeden": 1,
+  "python": "3.14.6",
+  "plattform": "Windows-11-10.0.26300-SP0",
+  "ortools": "9.15.6755",
+  "highspy": "1.16.1"
+ },
+ "exakt": {
+  "3": {
+   "N": 9,
+   "zustaende": 512,
+   "bild": 128,
+   "gaerten": 384,
+   "E": [
+    0,
+    9,
+    36,
+    84,
+    0,
+    126,
+    84,
+    36,
+    9,
+    0
+   ]
+  },
+  "4": {
+   "N": 16,
+   "zustaende": 65536,
+   "bild": 17879,
+   "gaerten": 47657,
+   "E": [
+    0,
+    0,
+    32,
+    160,
+    544,
+    2704,
+    5288,
+    7744,
+    9040,
+    9360,
+    6752,
+    3808,
+    1656,
+    464,
+    88,
+    16,
+    1
+   ]
+  },
+  "5": {
+   "N": 25,
+   "zustaende": 33554432,
+   "bild": 8520996,
+   "gaerten": 25033436,
+   "E": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    310,
+    6700,
+    60750,
+    282100,
+    844975,
+    1866750,
+    3058100,
+    4013150,
+    4342825,
+    3923150,
+    2996390,
+    1910650,
+    1026350,
+    461800,
+    172250,
+    52335,
+    12225,
+    2300,
+    300,
+    25,
+    1
+   ]
+  }
+ },
+ "pgrid": [
+  {
+   "n": 6,
+   "p": 0.2,
+   "m": 150,
+   "gefunden": 140,
+   "ohne": 10,
+   "unbekannt": 0,
+   "anteil_ohne": 0.06666666666666667,
+   "se": 0.02036700308869262,
+   "konf_med_alle": 196.5,
+   "konf_med_mit": 179.5,
+   "konf_med_ohne": 1867.5,
+   "sek_med": 0.0335,
+   "sek_q90": 0.15739999999999998,
+   "d_mittel": 0.204816,
+   "probe_fehler": 0
+  },
+  {
+   "n": 6,
+   "p": 0.25,
+   "m": 150,
+   "gefunden": 129,
+   "ohne": 21,
+   "unbekannt": 0,
+   "anteil_ohne": 0.14,
+   "se": 0.028331372481167703,
+   "konf_med_alle": 299.5,
+   "konf_med_mit": 210.0,
+   "konf_med_ohne": 2005.0,
+   "sek_med": 0.049,
+   "sek_q90": 0.2561,
+   "d_mittel": 0.24259133333333333,
+   "probe_fehler": 0
+  },
+  {
+   "n": 6,
+   "p": 0.3,
+   "m": 150,
+   "gefunden": 110,
+   "ohne": 40,
+   "unbekannt": 0,
+   "anteil_ohne": 0.26666666666666666,
+   "se": 0.036106837353937604,
+   "konf_med_alle": 938.0,
+   "konf_med_mit": 539.0,
+   "konf_med_ohne": 1690.5,
+   "sek_med": 0.12,
+   "sek_q90": 0.287,
+   "d_mittel": 0.299448,
+   "probe_fehler": 0
+  },
+  {
+   "n": 6,
+   "p": 0.35,
+   "m": 150,
+   "gefunden": 65,
+   "ohne": 85,
+   "unbekannt": 0,
+   "anteil_ohne": 0.5666666666666667,
+   "se": 0.04046031434674028,
+   "konf_med_alle": 1218.0,
+   "konf_med_mit": 569.0,
+   "konf_med_ohne": 1522.0,
+   "sek_med": 0.19,
+   "sek_q90": 0.3352,
+   "d_mittel": 0.3570373333333333,
+   "probe_fehler": 0
+  },
+  {
+   "n": 6,
+   "p": 0.4,
+   "m": 150,
+   "gefunden": 32,
+   "ohne": 118,
+   "unbekannt": 0,
+   "anteil_ohne": 0.7866666666666666,
+   "se": 0.03344868928395872,
+   "konf_med_alle": 1286.0,
+   "konf_med_mit": 747.5,
+   "konf_med_ohne": 1343.0,
+   "sek_med": 0.214,
+   "sek_q90": 0.3362,
+   "d_mittel": 0.4001886666666667,
+   "probe_fehler": 0
+  },
+  {
+   "n": 6,
+   "p": 0.45,
+   "m": 150,
+   "gefunden": 25,
+   "ohne": 125,
+   "unbekannt": 0,
+   "anteil_ohne": 0.8333333333333334,
+   "se": 0.030429030972509225,
+   "konf_med_alle": 1179.0,
+   "konf_med_mit": 621.0,
+   "konf_med_ohne": 1225.0,
+   "sek_med": 0.218,
+   "sek_q90": 0.32259999999999994,
+   "d_mittel": 0.45333,
+   "probe_fehler": 0
+  },
+  {
+   "n": 6,
+   "p": 0.5,
+   "m": 150,
+   "gefunden": 16,
+   "ohne": 134,
+   "unbekannt": 0,
+   "anteil_ohne": 0.8933333333333333,
+   "se": 0.02520435000668058,
+   "konf_med_alle": 1025.0,
+   "konf_med_mit": 665.0,
+   "konf_med_ohne": 1062.5,
+   "sek_med": 0.2045,
+   "sek_q90": 0.31139999999999995,
+   "d_mittel": 0.4937046666666667,
+   "probe_fehler": 0
+  },
+  {
+   "n": 6,
+   "p": 0.55,
+   "m": 150,
+   "gefunden": 12,
+   "ohne": 138,
+   "unbekannt": 0,
+   "anteil_ohne": 0.92,
+   "se": 0.022150996967781528,
+   "konf_med_alle": 985.5,
+   "konf_med_mit": 722.0,
+   "konf_med_ohne": 999.5,
+   "sek_med": 0.207,
+   "sek_q90": 0.29919999999999997,
+   "d_mittel": 0.5451853333333334,
+   "probe_fehler": 0
+  },
+  {
+   "n": 6,
+   "p": 0.6,
+   "m": 150,
+   "gefunden": 1,
+   "ohne": 149,
+   "unbekannt": 0,
+   "anteil_ohne": 0.9933333333333333,
+   "se": 0.006644407283433823,
+   "konf_med_alle": 818.5,
+   "konf_med_mit": 1564.0,
+   "konf_med_ohne": 817.0,
+   "sek_med": 0.204,
+   "sek_q90": 0.28269999999999995,
+   "d_mittel": 0.604448,
+   "probe_fehler": 0
+  },
+  {
+   "n": 7,
+   "p": 0.2,
+   "m": 100,
+   "gefunden": 99,
+   "ohne": 1,
+   "unbekannt": 0,
+   "anteil_ohne": 0.01,
+   "se": 0.0099498743710662,
+   "konf_med_alle": 292.0,
+   "konf_med_mit": 292.0,
+   "konf_med_ohne": 8999.0,
+   "sek_med": 0.0725,
+   "sek_q90": 0.3985000000000012,
+   "d_mittel": 0.200007,
+   "probe_fehler": 0
+  },
+  {
+   "n": 7,
+   "p": 0.25,
+   "m": 100,
+   "gefunden": 87,
+   "ohne": 13,
+   "unbekannt": 0,
+   "anteil_ohne": 0.13,
+   "se": 0.03363034344160047,
+   "konf_med_alle": 711.0,
+   "konf_med_mit": 591.0,
+   "konf_med_ohne": 6823.0,
+   "sek_med": 0.163,
+   "sek_q90": 1.2844,
+   "d_mittel": 0.25163199999999997,
+   "probe_fehler": 0
+  },
+  {
+   "n": 7,
+   "p": 0.3,
+   "m": 100,
+   "gefunden": 65,
+   "ohne": 35,
+   "unbekannt": 0,
+   "anteil_ohne": 0.35,
+   "se": 0.047696960070847276,
+   "konf_med_alle": 2979.0,
+   "konf_med_mit": 1257.0,
+   "konf_med_ohne": 5338.0,
+   "sek_med": 0.658,
+   "sek_q90": 1.595900000000001,
+   "d_mittel": 0.30284799999999995,
+   "probe_fehler": 0
+  },
+  {
+   "n": 7,
+   "p": 0.35,
+   "m": 100,
+   "gefunden": 46,
+   "ohne": 54,
+   "unbekannt": 0,
+   "anteil_ohne": 0.54,
+   "se": 0.04983974317750845,
+   "konf_med_alle": 4132.5,
+   "konf_med_mit": 1830.0,
+   "konf_med_ohne": 4935.0,
+   "sek_med": 1.0154999999999998,
+   "sek_q90": 1.5484,
+   "d_mittel": 0.35755,
+   "probe_fehler": 0
+  },
+  {
+   "n": 7,
+   "p": 0.4,
+   "m": 100,
+   "gefunden": 26,
+   "ohne": 74,
+   "unbekannt": 0,
+   "anteil_ohne": 0.74,
+   "se": 0.04386342439892262,
+   "konf_med_alle": 4246.0,
+   "konf_med_mit": 1911.5,
+   "konf_med_ohne": 4327.5,
+   "sek_med": 0.8915,
+   "sek_q90": 1.2295,
+   "d_mittel": 0.399184,
+   "probe_fehler": 0
+  },
+  {
+   "n": 7,
+   "p": 0.45,
+   "m": 100,
+   "gefunden": 16,
+   "ohne": 84,
+   "unbekannt": 0,
+   "anteil_ohne": 0.84,
+   "se": 0.036660605559646724,
+   "konf_med_alle": 3956.5,
+   "konf_med_mit": 2452.0,
+   "konf_med_ohne": 4072.5,
+   "sek_med": 0.903,
+   "sek_q90": 1.2913999999999999,
+   "d_mittel": 0.44714999999999994,
+   "probe_fehler": 0
+  },
+  {
+   "n": 7,
+   "p": 0.5,
+   "m": 100,
+   "gefunden": 5,
+   "ohne": 95,
+   "unbekannt": 0,
+   "anteil_ohne": 0.95,
+   "se": 0.021794494717703377,
+   "konf_med_alle": 3563.0,
+   "konf_med_mit": 1152.0,
+   "konf_med_ohne": 3567.0,
+   "sek_med": 0.885,
+   "sek_q90": 1.1839000000000002,
+   "d_mittel": 0.500817,
+   "probe_fehler": 0
+  },
+  {
+   "n": 7,
+   "p": 0.55,
+   "m": 100,
+   "gefunden": 5,
+   "ohne": 95,
+   "unbekannt": 0,
+   "anteil_ohne": 0.95,
+   "se": 0.021794494717703377,
+   "konf_med_alle": 3171.0,
+   "konf_med_mit": 527.0,
+   "konf_med_ohne": 3193.0,
+   "sek_med": 0.798,
+   "sek_q90": 1.1675,
+   "d_mittel": 0.547339,
+   "probe_fehler": 0
+  },
+  {
+   "n": 7,
+   "p": 0.6,
+   "m": 100,
+   "gefunden": 1,
+   "ohne": 99,
+   "unbekannt": 0,
+   "anteil_ohne": 0.99,
+   "se": 0.009949874371066205,
+   "konf_med_alle": 2846.5,
+   "konf_med_mit": 1926.0,
+   "konf_med_ohne": 2850.0,
+   "sek_med": 0.719,
+   "sek_q90": 0.9649000000000001,
+   "d_mittel": 0.599379,
+   "probe_fehler": 0
+  },
+  {
+   "n": 8,
+   "p": 0.3,
+   "m": 60,
+   "gefunden": 42,
+   "ohne": 18,
+   "unbekannt": 0,
+   "anteil_ohne": 0.3,
+   "se": 0.05916079783099616,
+   "konf_med_alle": 4125.0,
+   "konf_med_mit": 1741.0,
+   "konf_med_ohne": 14508.0,
+   "sek_med": 1.1509999999999998,
+   "sek_q90": 5.7122,
+   "d_mittel": 0.2968716666666667,
+   "probe_fehler": 0
+  },
+  {
+   "n": 8,
+   "p": 0.35,
+   "m": 60,
+   "gefunden": 29,
+   "ohne": 31,
+   "unbekannt": 0,
+   "anteil_ohne": 0.5166666666666667,
+   "se": 0.06451385151296608,
+   "konf_med_alle": 8316.5,
+   "konf_med_mit": 3584.0,
+   "konf_med_ohne": 11723.0,
+   "sek_med": 3.024,
+   "sek_q90": 5.217700000000001,
+   "d_mittel": 0.35494166666666666,
+   "probe_fehler": 0
+  },
+  {
+   "n": 8,
+   "p": 0.4,
+   "m": 60,
+   "gefunden": 21,
+   "ohne": 39,
+   "unbekannt": 0,
+   "anteil_ohne": 0.65,
+   "se": 0.06157651067303722,
+   "konf_med_alle": 9051.5,
+   "konf_med_mit": 3861.0,
+   "konf_med_ohne": 10804.0,
+   "sek_med": 3.0615,
+   "sek_q90": 5.442700000000001,
+   "d_mittel": 0.3880233333333333,
+   "probe_fehler": 0
+  },
+  {
+   "n": 8,
+   "p": 0.45,
+   "m": 60,
+   "gefunden": 9,
+   "ohne": 51,
+   "unbekannt": 0,
+   "anteil_ohne": 0.85,
+   "se": 0.046097722286464436,
+   "konf_med_alle": 8097.0,
+   "konf_med_mit": 5037.0,
+   "konf_med_ohne": 8199.0,
+   "sek_med": 3.178,
+   "sek_q90": 4.697900000000001,
+   "d_mittel": 0.44791499999999995,
+   "probe_fehler": 0
+  },
+  {
+   "n": 8,
+   "p": 0.5,
+   "m": 60,
+   "gefunden": 2,
+   "ohne": 58,
+   "unbekannt": 0,
+   "anteil_ohne": 0.9666666666666667,
+   "se": 0.023174059571793564,
+   "konf_med_alle": 6560.0,
+   "konf_med_mit": 3652.0,
+   "konf_med_ohne": 6701.5,
+   "sek_med": 2.6305,
+   "sek_q90": 3.6093,
+   "d_mittel": 0.5171866666666667,
+   "probe_fehler": 0
+  }
+ ],
+ "pgrid_auswertung": {
+  "je_n": {
+   "6": {
+    "p_halb": 0.33888888888888885,
+    "erst_ueber_09": 0.55
+   },
+   "7": {
+    "p_halb": 0.33947368421052626,
+    "erst_ueber_09": 0.5
+   },
+   "8": {
+    "p_halb": 0.34615384615384615,
+    "erst_ueber_09": 0.5
+   }
+  },
+  "beweis_teurer": {
+   "6": {
+    "zellen": 8,
+    "beweis_teurer": 8,
+    "p_von": 0.2,
+    "p_bis": 0.55
+   },
+   "7": {
+    "zellen": 5,
+    "beweis_teurer": 5,
+    "p_von": 0.25,
+    "p_bis": 0.45
+   },
+   "8": {
+    "zellen": 3,
+    "beweis_teurer": 3,
+    "p_von": 0.3,
+    "p_bis": 0.4
+   }
+  },
+  "plateau_n6": {
+   "zellen": {
+    "0.35": {
+     "median": 1218.0,
+     "lo": 1135.5,
+     "hi": 1348.0,
+     "anteil_groesster": 0.24375,
+     "m": 150
+    },
+    "0.4": {
+     "median": 1286.0,
+     "lo": 1194.0,
+     "hi": 1353.5,
+     "anteil_groesster": 0.7455,
+     "m": 150
+    },
+    "0.45": {
+     "median": 1179.0,
+     "lo": 1053.5,
+     "hi": 1249.0,
+     "anteil_groesster": 0.01075,
+     "m": 150
+    }
+   },
+   "ueberlappen_paarweise": true,
+   "gipfel": true
+  },
+  "maximum_median": {
+   "6": {
+    "p": 0.4,
+    "median": 1286.0
+   },
+   "7": {
+    "p": 0.4,
+    "median": 4246.0
+   },
+   "8": {
+    "p": 0.4,
+    "median": 9051.5
+   }
+  },
+  "highs_vergleich": {
+   "mit_highs": 90,
+   "verglichen": 90,
+   "abweichend": 0,
+   "highs_unbekannt": 0
+  }
+ },
+ "p01": [
+  {
+   "n": 6,
+   "m": 350,
+   "ohne": 0,
+   "unbekannt": 0,
+   "gefunden": 350,
+   "obergrenze95": 0.008522709100561965,
+   "konf_med_alle": 68.5
+  },
+  {
+   "n": 7,
+   "m": 200,
+   "ohne": 0,
+   "unbekannt": 0,
+   "gefunden": 200,
+   "obergrenze95": 0.014867039231272083,
+   "konf_med_alle": 48.0
+  },
+  {
+   "n": 8,
+   "m": 200,
+   "ohne": 0,
+   "unbekannt": 0,
+   "gefunden": 200,
+   "obergrenze95": 0.014867039231272083,
+   "konf_med_alle": 63.5
+  },
+  {
+   "n": 9,
+   "m": 100,
+   "ohne": 0,
+   "unbekannt": 0,
+   "gefunden": 100,
+   "obergrenze95": 0.029513049607039932,
+   "konf_med_alle": 48.5
+  },
+  {
+   "n": 10,
+   "m": 100,
+   "ohne": 0,
+   "unbekannt": 0,
+   "gefunden": 100,
+   "obergrenze95": 0.029513049607039932,
+   "konf_med_alle": 93.0
+  },
+  {
+   "n": 12,
+   "m": 100,
+   "ohne": 0,
+   "unbekannt": 0,
+   "gefunden": 100,
+   "obergrenze95": 0.029513049607039932,
+   "konf_med_alle": 151.0
+  },
+  {
+   "n": 14,
+   "m": 100,
+   "ohne": 0,
+   "unbekannt": 0,
+   "gefunden": 100,
+   "obergrenze95": 0.029513049607039932,
+   "konf_med_alle": 213.0
+  }
+ ],
+ "aufwand": [
+  {
+   "n": 4,
+   "m": 30,
+   "gefunden": 9,
+   "ohne": 21,
+   "unbekannt": 0,
+   "konf_med_alle": 121.5,
+   "sek_med": 0.011,
+   "sek_q90": 0.015200000000000002
+  },
+  {
+   "n": 5,
+   "m": 30,
+   "gefunden": 5,
+   "ohne": 25,
+   "unbekannt": 0,
+   "konf_med_alle": 401.0,
+   "sek_med": 0.049,
+   "sek_q90": 0.08130000000000001
+  },
+  {
+   "n": 6,
+   "m": 150,
+   "gefunden": 16,
+   "ohne": 134,
+   "unbekannt": 0,
+   "konf_med_alle": 1025.0,
+   "sek_med": 0.2045,
+   "sek_q90": 0.31139999999999995
+  },
+  {
+   "n": 7,
+   "m": 100,
+   "gefunden": 5,
+   "ohne": 95,
+   "unbekannt": 0,
+   "konf_med_alle": 3563.0,
+   "sek_med": 0.885,
+   "sek_q90": 1.1839000000000002
+  },
+  {
+   "n": 8,
+   "m": 60,
+   "gefunden": 2,
+   "ohne": 58,
+   "unbekannt": 0,
+   "konf_med_alle": 6560.0,
+   "sek_med": 2.6305,
+   "sek_q90": 3.6093
+  },
+  {
+   "n": 9,
+   "m": 15,
+   "gefunden": 1,
+   "ohne": 14,
+   "unbekannt": 0,
+   "konf_med_alle": 14743.0,
+   "sek_med": 6.141,
+   "sek_q90": 10.543199999999999
+  },
+  {
+   "n": 10,
+   "m": 15,
+   "gefunden": 0,
+   "ohne": 15,
+   "unbekannt": 0,
+   "konf_med_alle": 19939.0,
+   "sek_med": 12.778,
+   "sek_q90": 19.3454
+  }
+ ],
+ "aufwand_wachstum": {
+  "n4_bis_n10": 2.3398490954614273,
+  "n5_bis_n10": 2.1842975575464365
+ },
+ "kodierung": [
+  {
+   "n": 6,
+   "m": 20,
+   "abweichungen": 0,
+   "tabelle": {
+    "konf_med": 917.0,
+    "sek_med": 0.17149999999999999,
+    "unbekannt": 0,
+    "ohne": 18
+   },
+   "onehot": {
+    "konf_med": 1326.5,
+    "sek_med": 0.40149999999999997,
+    "unbekannt": 0,
+    "ohne": 18
+   },
+   "highs": {
+    "konf_med": 661.5,
+    "sek_med": 1.123,
+    "unbekannt": 0,
+    "ohne": 18
+   }
+  },
+  {
+   "n": 7,
+   "m": 20,
+   "abweichungen": 0,
+   "tabelle": {
+    "konf_med": 3661.5,
+    "sek_med": 0.75,
+    "unbekannt": 0,
+    "ohne": 19
+   },
+   "onehot": {
+    "konf_med": 3802.0,
+    "sek_med": 3.5620000000000003,
+    "unbekannt": 0,
+    "ohne": 19
+   },
+   "highs": {
+    "konf_med": 2996.5,
+    "sek_med": 3.901,
+    "unbekannt": 0,
+    "ohne": 19
+   }
+  },
+  {
+   "n": 8,
+   "m": 10,
+   "abweichungen": 0,
+   "tabelle": {
+    "konf_med": 8510.5,
+    "sek_med": 3.0945,
+    "unbekannt": 0,
+    "ohne": 10
+   },
+   "onehot": {
+    "konf_med": 8151.5,
+    "sek_med": 19.023,
+    "unbekannt": 2,
+    "ohne": 8
+   },
+   "highs": {
+    "konf_med": 9778.5,
+    "sek_med": 14.528,
+    "unbekannt": 1,
+    "ohne": 9
+   }
+  }
+ ],
+ "planted": [
+  {
+   "n": 8,
+   "q": 0.1,
+   "y_dichte_mittel": 0.0292925,
+   "bild": {
+    "m": 40,
+    "gefunden": 40,
+    "ohne": 0,
+    "unbekannt": 0,
+    "anteil_ohne": 0.0,
+    "se": 0.0,
+    "konf_med_alle": 0.0,
+    "konf_med_mit": 0.0,
+    "konf_med_ohne": null,
+    "sek_med": 0.020999999999999998,
+    "sek_q90": 0.032,
+    "d_mittel": 0.0292925,
+    "probe_fehler": 0
+   },
+   "zufall": {
+    "m": 40,
+    "gefunden": 40,
+    "ohne": 0,
+    "unbekannt": 0,
+    "anteil_ohne": 0.0,
+    "se": 0.0,
+    "konf_med_alle": 10.5,
+    "konf_med_mit": 10.5,
+    "konf_med_ohne": null,
+    "sek_med": 0.026,
+    "sek_q90": 0.033100000000000004,
+    "d_mittel": 0.025755,
+    "probe_fehler": 0
+   }
+  },
+  {
+   "n": 8,
+   "q": 0.3,
+   "y_dichte_mittel": 0.33242000000000005,
+   "bild": {
+    "m": 40,
+    "gefunden": 40,
+    "ohne": 0,
+    "unbekannt": 0,
+    "anteil_ohne": 0.0,
+    "se": 0.0,
+    "konf_med_alle": 923.0,
+    "konf_med_mit": 923.0,
+    "konf_med_ohne": null,
+    "sek_med": 0.3305,
+    "sek_q90": 1.6651000000000002,
+    "d_mittel": 0.33242000000000005,
+    "probe_fehler": 0
+   },
+   "zufall": {
+    "m": 40,
+    "gefunden": 30,
+    "ohne": 10,
+    "unbekannt": 0,
+    "anteil_ohne": 0.25,
+    "se": 0.06846531968814576,
+    "konf_med_alle": 4402.5,
+    "konf_med_mit": 2596.0,
+    "konf_med_ohne": 13054.5,
+    "sek_med": 1.4260000000000002,
+    "sek_q90": 4.2466,
+    "d_mittel": 0.32032249999999995,
+    "probe_fehler": 0
+   }
+  },
+  {
+   "n": 8,
+   "q": 0.5,
+   "y_dichte_mittel": 0.27695499999999995,
+   "bild": {
+    "m": 40,
+    "gefunden": 40,
+    "ohne": 0,
+    "unbekannt": 0,
+    "anteil_ohne": 0.0,
+    "se": 0.0,
+    "konf_med_alle": 350.5,
+    "konf_med_mit": 350.5,
+    "konf_med_ohne": null,
+    "sek_med": 0.127,
+    "sek_q90": 0.4788000000000003,
+    "d_mittel": 0.27695499999999995,
+    "probe_fehler": 0
+   },
+   "zufall": {
+    "m": 40,
+    "gefunden": 34,
+    "ohne": 6,
+    "unbekannt": 0,
+    "anteil_ohne": 0.15,
+    "se": 0.05645794895318108,
+    "konf_med_alle": 1615.0,
+    "konf_med_mit": 1256.0,
+    "konf_med_ohne": 14787.5,
+    "sek_med": 0.4685,
+    "sek_q90": 3.8321000000000005,
+    "d_mittel": 0.27461,
+    "probe_fehler": 0
+   }
+  },
+  {
+   "n": 8,
+   "q": 0.7,
+   "y_dichte_mittel": 0.056245,
+   "bild": {
+    "m": 40,
+    "gefunden": 40,
+    "ohne": 0,
+    "unbekannt": 0,
+    "anteil_ohne": 0.0,
+    "se": 0.0,
+    "konf_med_alle": 19.5,
+    "konf_med_mit": 19.5,
+    "konf_med_ohne": null,
+    "sek_med": 0.0245,
+    "sek_q90": 0.038200000000000005,
+    "d_mittel": 0.056245,
+    "probe_fehler": 0
+   },
+   "zufall": {
+    "m": 40,
+    "gefunden": 40,
+    "ohne": 0,
+    "unbekannt": 0,
+    "anteil_ohne": 0.0,
+    "se": 0.0,
+    "konf_med_alle": 19.0,
+    "konf_med_mit": 19.0,
+    "konf_med_ohne": null,
+    "sek_med": 0.0265,
+    "sek_q90": 0.03860000000000001,
+    "d_mittel": 0.0456975,
+    "probe_fehler": 0
+   }
+  },
+  {
+   "n": 10,
+   "q": 0.3,
+   "y_dichte_mittel": 0.35124999999999995,
+   "bild": {
+    "m": 16,
+    "gefunden": 16,
+    "ohne": 0,
+    "unbekannt": 0,
+    "anteil_ohne": 0.0,
+    "se": 0.0,
+    "konf_med_alle": 4230.5,
+    "konf_med_mit": 4230.5,
+    "konf_med_ohne": null,
+    "sek_med": 2.466,
+    "sek_q90": 16.552500000000002,
+    "d_mittel": 0.35124999999999995,
+    "probe_fehler": 0
+   },
+   "zufall": {
+    "m": 16,
+    "gefunden": 5,
+    "ohne": 9,
+    "unbekannt": 2,
+    "anteil_ohne": 0.5625,
+    "se": 0.12401959270615269,
+    "konf_med_alle": 30890.0,
+    "konf_med_mit": 9897.0,
+    "konf_med_ohne": 33671.0,
+    "sek_med": 18.436,
+    "sek_q90": 29.746,
+    "d_mittel": 0.349375,
+    "probe_fehler": 0
+   }
+  },
+  {
+   "n": 14,
+   "q": 0.3,
+   "y_dichte_mittel": 0.33969166666666667,
+   "bild": {
+    "m": 12,
+    "gefunden": 10,
+    "ohne": 0,
+    "unbekannt": 2,
+    "anteil_ohne": 0.0,
+    "se": 0.0,
+    "konf_med_alle": 9131.5,
+    "konf_med_mit": 5544.5,
+    "konf_med_ohne": null,
+    "sek_med": 10.94,
+    "sek_q90": 29.9256,
+    "d_mittel": 0.33969166666666667,
+    "probe_fehler": 0
+   }
+  },
+  {
+   "n": 14,
+   "q": 0.5,
+   "y_dichte_mittel": 0.26615000000000005,
+   "bild": {
+    "m": 12,
+    "gefunden": 12,
+    "ohne": 0,
+    "unbekannt": 0,
+    "anteil_ohne": 0.0,
+    "se": 0.0,
+    "konf_med_alle": 1600.5,
+    "konf_med_mit": 1600.5,
+    "konf_med_ohne": null,
+    "sek_med": 1.56,
+    "sek_q90": 9.0326,
+    "d_mittel": 0.26615000000000005,
+    "probe_fehler": 0
+   }
+  }
+ ],
+ "gross": [
+  {
+   "n": 12,
+   "p": 0.3,
+   "m": 12,
+   "gefunden": 8,
+   "ohne": 0,
+   "unbekannt": 4,
+   "anteil_ohne": 0.0,
+   "se": 0.0,
+   "konf_med_alle": 25113.5,
+   "konf_med_mit": 13316.0,
+   "konf_med_ohne": null,
+   "sek_med": 19.3095,
+   "sek_q90": 30.022100000000002,
+   "d_mittel": 0.2876166666666667,
+   "probe_fehler": 0,
+   "konf_je_sek": 1300.5774359771096
+  },
+  {
+   "n": 12,
+   "p": 0.5,
+   "m": 12,
+   "gefunden": 0,
+   "ohne": 1,
+   "unbekannt": 11,
+   "anteil_ohne": 0.08333333333333333,
+   "se": 0.07978559231302818,
+   "konf_med_alle": 23230.0,
+   "konf_med_mit": null,
+   "konf_med_ohne": 23627.0,
+   "sek_med": 30.003,
+   "sek_q90": 30.009800000000002,
+   "d_mittel": 0.4884166666666667,
+   "probe_fehler": 0,
+   "konf_je_sek": 774.2559077425591
+  },
+  {
+   "n": 14,
+   "p": 0.3,
+   "m": 10,
+   "gefunden": 6,
+   "ohne": 0,
+   "unbekannt": 4,
+   "anteil_ohne": 0.0,
+   "se": 0.0,
+   "konf_med_alle": 24839.5,
+   "konf_med_mit": 20929.5,
+   "konf_med_ohne": null,
+   "sek_med": 26.875999999999998,
+   "sek_q90": 30.002,
+   "d_mittel": 0.28569999999999995,
+   "probe_fehler": 0,
+   "konf_je_sek": 924.2260753088258
+  },
+  {
+   "n": 14,
+   "p": 0.5,
+   "m": 10,
+   "gefunden": 0,
+   "ohne": 0,
+   "unbekannt": 10,
+   "anteil_ohne": 0.0,
+   "se": 0.0,
+   "konf_med_alle": 15996.0,
+   "konf_med_mit": null,
+   "konf_med_ohne": null,
+   "sek_med": 30.001,
+   "sek_q90": 30.011699999999998,
+   "d_mittel": 0.47450000000000003,
+   "probe_fehler": 0,
+   "konf_je_sek": 533.1822272590913
+  }
+ ]
+}
