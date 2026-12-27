@@ -82,7 +82,7 @@ def verdict_suche(res: S.Ergebnis, n: int, p_prozent: int, aufbau: str, zeit: fl
                            "Die Suche liefert **einen** Vorgänger, nicht alle.")
     if res.ausgang == S.KEIN_VORGAENGER:
         return "info", (f"**Kein Vorgänger** ({name}, {aufwand}, {de(res.sekunden, 2)} s): der Löser hat bewiesen, dass es keinen Zustand x mit F(x) = y gibt. "
-                        f"Dieser Zielzustand (n = {n}, p = {de(p_prozent / 100, 2)}) ist ein **Garten Eden** (englisch Orphan); gesagt ist das nur für diesen einen Zustand.")
+                        f"Dieser Zielzustand (n = {n}, p = {de(p_prozent / 100, 2)}) ist ein **Garten Eden**; gesagt ist das nur für diesen einen Zustand.")
     grenzen = f"Zeitgrenze {de(zeit, 0)} s" + (f" oder {tausend(grenze)} {res.einheit.lower()}" if grenze else "")
     return "warning", (f"**Unbekannt** nach {de(res.sekunden, 1)} s ({name}, {aufwand}, {grenzen}): der Löser hat weder einen Vorgänger gefunden noch bewiesen, dass es keinen gibt. "
                        "Das ist **keine** Aussage „kein Vorgänger“; mit mehr Zeit kann jeder der beiden anderen Ausgänge folgen.")

@@ -92,7 +92,7 @@ with st.container(key="kopf"):
 st.markdown(
     """
 Die Regel des **Spiels des Lebens** (B3/S23, synchron, Rand umlaufend) rechnet **vorwärts** billig: aus einem Zustand folgt der nächste. Gefragt wird hier **rückwärts**:
-Gibt es zu einem Zustand y einen **Vorgänger** x, aus dem y in einem Schritt entsteht? Zustände ohne Vorgänger heißen **Gärten Eden** (englisch Garden of Eden, Orphan).
+Gibt es zu einem Zustand y einen **Vorgänger** x, aus dem y in einem Schritt entsteht? Zustände ohne Vorgänger heißen **Gärten Eden** (englisch Garden of Eden). Ein **Orphan** ist etwas anderes: ein endliches Muster ohne Vorgänger auf dem unendlichen Gitter; laut Kari (Skript, Abschnitt 2.4) gibt es keins mit 6×6-Quadrat.
 Auf kleinen **Tori** (n×n-Gitter, Rand umlaufend) zählt die App alle Zustände aus (n ≤ 5), sucht für Zufallszustände mit einem **Löser** (CP-SAT, HiGHS) und misst,
 wie der Anteil ohne Vorgänger von der Dichte p abhängt, was die Suche kostet und wo sie **unbekannt** endet. Erfundene Zufallszustände, ein Modell, keine Beratung.
 
@@ -396,7 +396,7 @@ $$|F(\{0,1\}^N)|<2^N\ \Longrightarrow\ \text{es gibt Zustände ohne Vorgänger.}
 
 **Aufwand.** Der Löser zählt Konflikte (CP-SAT) bzw. Knoten (HiGHS); das geometrische Mittel des Median-Verhältnisses je Schritt in $n$ ist $(M_{10}/M_{4})^{1/6}$ mit dem Median $M_n$ der Konflikte über alle Zustände, auch bei sich änderndem Anteil ohne Vorgänger; es ist kein Wachstumsgesetz.
 
-**Literatur** (aus der Literatur, Zusammenfassung gelesen; vor Veröffentlichung am Original zu prüfen): Salo, Törmä: Computing backwards with the Game of Life, NP-Vollständigkeit der Vorgängersuche und coNP-Vollständigkeit der Orphans für gebaute Muster auf der unendlichen Ebene (arXiv 2308.10198). Bain: Time-Reversal in Conway's Life as SAT (LNCS 4830, 2007), nur als Suchtreffer bekannt, nicht gelesen.
+**Literatur** (aus der Literatur; vor Veröffentlichung am Original zu prüfen): Salo, Törmä: Structure and computability of preimages in the Game of Life (arXiv 2308.10198v2; Zusammenfassung und Einleitung gelesen; die erste Fassung hieß „Computing backwards with Game of Life, part 1: wires and circuits“): NP-Vollständigkeit der Vorgängersuche und coNP-Vollständigkeit der Orphans für gebaute Muster auf der unendlichen Ebene. Bain: Time-Reversal in Conway's Life as SAT (LNCS 4830, 2007), nur als Suchtreffer bekannt, nicht gelesen.
         """
     )
 

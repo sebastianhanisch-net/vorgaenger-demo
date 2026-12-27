@@ -6,7 +6,7 @@ Stück der Linie **Zellularautomaten** in der „Konzepte“-Reihe für die Webs
 
 ## Kernfrage
 
-Auf dem endlichen Torus ist F nicht injektiv (zum Beispiel haben das leere Brett und eine einzelne lebende Zelle dasselbe Bild); bei endlicher Zustandsmenge heißt das: nicht jeder Zustand ist ein Bild, es gibt also Zustände ohne Vorgänger (Gärten Eden, englisch Orphans). Wie häufig sind sie unter Zufallszuständen, wovon hängt das ab (Dichte p des Zielzustands, Größe n), und wie teuer ist die Antwort für einen Löser: gefunden, bewiesen kein Vorgänger oder nach der Zeitgrenze unbekannt?
+Auf dem endlichen Torus ist F nicht injektiv (zum Beispiel haben das leere Brett und eine einzelne lebende Zelle dasselbe Bild); bei endlicher Zustandsmenge heißt das: nicht jeder Zustand ist ein Bild, es gibt also Zustände ohne Vorgänger (Gärten Eden). Ein **Orphan** ist etwas anderes: ein endliches Muster ohne Vorgänger auf dem unendlichen Gitter; laut Kari (*Cellular Automata*, Skript 2026, Abschnitt 2.4) gibt es keins mit 6×6-Quadrat, während auf dem 6×6-Torus Zustände ohne Vorgänger gemessen sind. Wie häufig sind sie unter Zufallszuständen, wovon hängt das ab (Dichte p des Zielzustands, Größe n), und wie teuer ist die Antwort für einen Löser: gefunden, bewiesen kein Vorgänger oder nach der Zeitgrenze unbekannt?
 
 Drei Ausgänge werden nie vermischt: **gefunden** (jeder gelieferte Vorgänger wird durch den Vorwärtsschritt bestätigt), **kein Vorgänger** (Auskunft des Lösers: `INFEASIBLE`; bei 90 Zuständen von einem zweiten Löser bestätigt) und **unbekannt** (Zeit- oder Konfliktgrenze; keine Aussage über die Existenz).
 
@@ -38,7 +38,7 @@ Die Vormessungen des Plans (`PLAN-08-vorgaenger.md`) wurden mit SplitMix64 neu g
 * **Dichte 0,1, 6×6:** der Plan nannte 1 von 350; neu 0 von 350 (95-%-Obergrenze 0,9 %). Die Aussage bleibt eine Zählung mit Obergrenze, kein Beweis „keiner“; exakt gibt es Gärten Eden bei p = 0,1 auf dem 4×4- (14,0 %) und 5×5-Torus (0,29 %).
 * **„Ab n = 12 reicht 30 s meist nicht“ gilt nur bei p = 0,5.** Neu: p = 0,5 21 von 22 unbekannt, p = 0,3 nur 8 von 22 (n = 12: 4 von 12; n = 14: 4 von 10; Plan gepoolt n = 12 15 von 30). Die App und die Kernbotschaft nennen die Zählung je p.
 * **Bild gegen Zufallszustand:** der Median der Konflikte ist beim Bild in 4 von 5 Zellen kleiner. Ausnahme n = 8, q = 0,7 (y-Dichte 0,056; Bild 20, Zufallszustand 19 Konflikte): bei so dünnen Zuständen ist beides trivial.
-* **n = 8, onehot und HiGHS:** von 10 Zuständen enden bei onehot 2 und bei HiGHS 1 in 30 s mit „unbekannt“; die Mediane (Konflikte, Sekunden) laufen über alle 10 Zustände, die Abbrüche mit eingerechnet, also als Untergrenze.
+* **n = 8, onehot und HiGHS:** von 10 Zuständen enden bei onehot 2 und bei HiGHS 1 in 30 s mit „unbekannt“; die Mediane (Konflikte bzw. Knoten, Sekunden) laufen über alle 10 Zustände, die Abbrüche mit ihrem Stand beim Abbruch. Nur der Konflikt-Median von onehot (8152) ist dadurch eine Untergrenze (ein abgebrochener Zustand liegt an der Mitte); bei den Sekunden und beim Knoten-Median von HiGHS liegen die Abbrüche oberhalb der Mitte, der Median ändert sich durch längeres Rechnen nicht.
 * Die Vorwärtszeit (6 bis 15 µs im Plan) ist keine eingefrorene Zahl mehr: die App misst den Schritt live auf dem jeweiligen Rechner.
 
 ## Befunde (gemessen, keine Behauptungen)
@@ -67,10 +67,10 @@ Die Aufzählung und das Transfermatrix-Verfahren (3×3: 128 Bilder, 84 Vorgänge
 
 ## Ehrliche Grenzen
 
-* **Zufallszustände auf kleinen Tori, nicht gebaute Muster.** Die Literatur zeigt NP- bzw. coNP-Vollständigkeit für gebaute Muster endlicher Träger auf der unendlichen Ebene (Salo, Törmä, arXiv 2308.10198, aus der Literatur, Zusammenfassung gelesen). Hier wird nur gemessen, was ein Löser bei Zufallszuständen bis n = 14 kostet. „Rückwärts ist NP-schwer“ steht hier nicht.
+* **Zufallszustände auf kleinen Tori, nicht gebaute Muster.** Die Literatur zeigt NP- bzw. coNP-Vollständigkeit für gebaute Muster endlicher Träger auf der unendlichen Ebene (Salo, Törmä, arXiv 2308.10198, aus der Literatur, Zusammenfassung und Einleitung gelesen). Hier wird nur gemessen, was ein Löser bei Zufallszuständen bis n = 14 kostet. „Rückwärts ist NP-schwer“ steht hier nicht.
 * **Aufwand ist Löser, Kodierung, Einstellung und Zeitgrenze:** ein Faden, Standardeinstellungen, 30 s, nicht abgestimmt; ein reiner SAT-Löser, mehrere Fäden und abgestimmte Kodierungen sind nicht gemessen. „Unbekannt nach 30 s“ sagt auch etwas über die Wanduhr (Konflikte je Sekunde sinken mit n).
 * **Sekunden hängen am Rechner.** Gemessen auf einem ausgelasteten Windows-Rechner (Python 3.14.6, OR-Tools 9.15.6755, highspy 1.16.1); Cloud-Zeiten sind nicht gemessen. Konflikte sind bei festem Zufalls-Seed des Lösers deterministisch, aber über Versionen und Plattformen nicht garantiert gleich.
-* **Stichproben:** 15 bis 350 Zustände je Zelle, Raster 0,05; kleine Unterschiede (etwa der Gipfel bei n = 7, 8) sind nicht aufgelöst. Bei n = 9 und 10 liegen nur 15 Zustände vor.
+* **Stichproben:** 10 bis 350 Zustände je Zelle, Raster 0,05; kleine Unterschiede (etwa der Gipfel bei n = 7, 8) sind nicht aufgelöst. Bei n = 9 und 10 liegen nur 15 Zustände vor.
 * **Der Anteil ist über n nicht monoton** (exakt 0,750; 0,727; 0,746 bei p = 0,5): ein kleiner Torus ist kein Modell eines großen. Der 3×3-Torus ist K9.
 * **Andere Ränder, Nachbarschaften und Regeln** sind nicht gemessen; der Anteil ohne Vorgänger bei festem Rand ist eine andere Zahl.
 * **Modell, keine Wirklichkeit:** erfundene Zufallszustände eines Zellularautomaten; keine Aussage über Lebewesen oder Verkehr.
@@ -130,7 +130,7 @@ python tools/vrg_make_tables.py --check
 
 ## Urheberschaft
 
-Idee, Modell, Code und Texte sind KI-gestützt entstanden; die Prüfung läuft automatisiert (Tests, Orakel, Rohdaten-Nachrechnung) und durch den Betreiber nur stichprobenartig. Literaturangaben stammen aus Zusammenfassungen und sind vor einer Veröffentlichung am Original zu prüfen.
+Idee, Modell, Code und Texte sind KI-gestützt entstanden; die Prüfung läuft automatisiert (Tests, Orakel, Rohdaten-Nachrechnung) und durch den Betreiber nur stichprobenartig. Literaturangaben stammen aus Zusammenfassungen und Einleitungen und sind vor einer Veröffentlichung am Original zu prüfen.
 
 Gebaut mit Streamlit, Plotly, NumPy, OR-Tools (CP-SAT) und HiGHS.
 
